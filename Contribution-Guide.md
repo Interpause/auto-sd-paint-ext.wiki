@@ -1,6 +1,6 @@
 ## Overview
 
-Refer to <https://github.com/Interpause/auto-sd-krita/wiki/TODO>. Pull requests are nice, thanks.
+Refer to <https://github.com/Interpause/auto-sd-paint-ext/wiki/TODO>. Pull requests are nice, thanks.
 
 ## Tips
 
