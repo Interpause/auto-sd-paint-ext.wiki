@@ -6,6 +6,7 @@ If `Stable Diffusion Plugin` is not present, ensure you followed [Install the pl
 
 ### Others
 
+- If you used the symlink install, do check you didn't rename/move the repository or otherwise cause the symlink to become invalid.
 - Are you running the modified backend? Do note the plugin isn't compatible with the backend of other plugins or the incomplete official API.
 - Delete `krita_diff_plugin.ini` and `krita_diff_plugin_scripts.ini` from `%APPDATA%\krita` (on Windows) or `~/.config/krita` (on Linux) if the plugin is unable to start.
 - If the plugin is able to start but doesn't function as expected, try `Restore Defaults` under the Config tab.
