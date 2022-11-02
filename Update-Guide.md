@@ -2,10 +2,10 @@
 
 ### Extension
 
-Unfortunately, there is no system for Extensions to auto-update. Either re-download or do `git pull` within the `auto-sd-paint-ext` folder inside of `stable-diffusion-webui\extensions` to update the extension. 
+If `git` was used to install the extension, the extension will attempt to auto-update on startup. Else, repeat [Install the Extension](https://github.com/Interpause/auto-sd-paint-ext/wiki/Install-Guide#install-the-extension).
 
 ### Plugin
 
 If you used the **symlink install** then no action is required here besides restarting Krita.
 
-Otherwise, repeat [Install the plugin](https://github.com/Interpause/auto-sd-paint-ext/wiki/Install-Guide#install-the-plugin) after pulling the updates.
+Otherwise, repeat [Install the Plugin](https://github.com/Interpause/auto-sd-paint-ext/wiki/Install-Guide#install-the-plugin) after pulling the updates.
