@@ -2,9 +2,10 @@ If you can solve any of these, feel free to make a pull request.
 
 ## Documentation
 
-### Feature Videos
+- **The Install Video Guide** (especially now that it should be even easier)
+- Update what features exist on the Features page.
 
-**The Install Video Guide** (especially now that it should be even easier)
+### Feature Videos
 
 Short, under 5 mins videos demonstrating each feature.
 
