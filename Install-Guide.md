@@ -56,4 +56,4 @@ The `SD Plugin` docked window should appear on the left of the Krita window. If 
 
 - [Troubleshooting](https://github.com/Interpause/auto-sd-paint-ext/wiki/Troubleshooting)
 - [Update Guide](https://github.com/Interpause/auto-sd-paint-ext/wiki/Update-Guide)
-- [Usage Guide](https://github.com/Interpause/auto-sd-krita/wiki/Usage-Guide)
+- [Usage Guide](https://github.com/Interpause/auto-sd-paint-ext/wiki/Usage-Guide)
