@@ -1,10 +1,8 @@
 This guide is primarily written for Windows users. However, development is done on a (Gentoo) Linux laptop, so Linux users should have a smooth setup.
 
-If you already have installed AUTOMATIC1111's fork, you might want to check out this first: [Quick Switch Using Existing AUTOMATIC1111 Install](https://github.com/Interpause/auto-sd-krita/wiki/Quick-Switch-Using-Existing-AUTOMATIC1111-Install).
+**NOTE**: Even if you have used a _another/previous Krita plugin_, you must follow [Installing the Extension](#installing-the-extension) below. Our APIs are very unlikely to be compatible.
 
-**NOTE**: Even if you have used a _another/previous Krita plugin_, you must follow [Installing the WebUI/Backend](#installing-the-webuibackend) below. Our APIs are very unlikely to be compatible.
-
-## Installing the WebUI/Backend
+## Installing AUTOMATIC1111's Fork
 
 Follow the corresponding installation guide from AUTOMATIC1111's wiki:
 
@@ -12,26 +10,11 @@ Follow the corresponding installation guide from AUTOMATIC1111's wiki:
 - [AMD GPU](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Install-and-Run-on-AMD-GPUs)
 - [Apple](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Installation-on-Apple-Silicon)
 
-The installation process is almost exactly the same because instead of modifying the codebase, the backend server calls the webUI's internal APIs. If there are any issues, you might want to look at [AUTOMATIC1111's wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki) first before [submitting an issue](https://github.com/Interpause/auto-sd-krita/issues).
+## Installing the Extension
 
-**However**, I appended `.template` to `webui-user.bat` and `webui.sh`. So first, _copy_ `webui-user.bat.template` and _rename_ it to `webui-user.bat`. Afterwards, fill in the values. For example:
+Download or clone this repository `https://github.com/Interpause/auto-sd-paint-ext` into the `extensions` folder within AUTOMATIC1111's `stable-diffusion-webui` repository. Make sure to add `--api` to `COMMANDLINE_ARGS` in `webui-user.bat` or `webui-user.sh`.
 
-```bat
-:: copy & rename `webui-user.bat.template` to `webui-user.bat`
-@echo off
-
-:: i.e. using Python Launcher from https://www.python.org/getit/
-set PYTHON=py -3.10
-:: below can be left empty for most installations
-set GIT=
-set VENV_DIR=
-:: set CLI args you like, for example:
-set COMMANDLINE_ARGS= --medvram --always-batch-cond-uncond --listen
-
-call webui.bat
-```
-
-Afterwards, double click `webui-user.bat` as per normal to run it & begin the (_extremely_ long; be patient) installation.
+Afterwards, double click `webui-user.bat` as per normal to run it.
 
 ## Plugin Installation
 
@@ -45,9 +28,7 @@ On the popup, click `Open Resource Folder`. Take note of the `pykrita` folder lo
 
 ### Install the plugin
 
-The following assumes you cloned/downloaded the repository to `C:\Users\john\Documents` and did not rename the folder from `auto-sd-krita`. Adjust accordingly.
-
-The plugin consists of the `krita_diff` folder and `krita_diff.desktop` file located in `C:\Users\john\Documents\auto-sd-krita\krita_plugin`. To install the plugin, copy them into the `pykrita` folder from earlier.
+The plugin consists of the `krita_diff` folder and `krita_diff.desktop` file located in `stable-diffusion-webui\extensions\auto-sd-paint-ext\frontends\krita`. To install the plugin, copy them into the `pykrita` folder from earlier.
 
 #### (Alternative) Symlink install
 
@@ -57,8 +38,8 @@ Open an admin prompt and run the following commands, adjusting the file/folder p
 
 ```bat
 cd <location-of-pykrita-folder>
-mklink /j krita_diff C:\Users\john\Documents\auto-sd-krita\krita_plugin\krita_diff
-mklink krita_diff.desktop C:\Users\john\Documents\auto-sd-krita\krita_plugin\krita_diff.desktop
+mklink /j krita_diff <location-of-auto-fork>\stable-diffusion-webui\extensions\auto-sd-paint-ext\frontends\krita\krita_diff
+mklink krita_diff.desktop <location-of-auto-fork>\stable-diffusion-webui\extensions\auto-sd-paint-ext\frontends\krita\krita_diff.desktop
 ```
 
 ### Enabling the plugin
@@ -79,9 +60,9 @@ If `Stable Diffusion Plugin` is not present, ensure you followed [Install the pl
 
 ## Updating
 
-### WebUI/Backend
+### Extension
 
-If installed using `git`, the code should automatically pull updates on start up. If it doesn't, open a Command Prompt inside the `auto-sd-krita` folder and do `git pull` or use [Github Desktop](https://desktop.github.com/) to do so.
+Unfortunately, there is no system for Extensions to auto-update. Either re-download or do `git pull` within the `auto-sd-paint-ext` folder inside of `stable-diffusion-webui\extensions` to update the extension. 
 
 ### Plugin
 
