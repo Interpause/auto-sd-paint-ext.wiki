@@ -52,30 +52,8 @@ mklink krita_diff.desktop <location-of-auto-fork>\stable-diffusion-webui\extensi
 
 The `SD Plugin` docked window should appear on the left of the Krita window. If it does not, look on the menubar under `Settings > Dockers` for `SD Plugin`.
 
-### Troubleshooting
-
-If the `SD Plugin` docked window doesn't appear and isn't present under `Settings > Dockers`, follow steps 1 to 4 from [Enabling the plugin](#enabling-the-plugin). `Stable Diffusion Plugin` will likely be greyed out. [Submit an issue](https://github.com/Interpause/auto-sd-krita/issues) with the error message that is shown when hovering over it.
-
-If `Stable Diffusion Plugin` is not present, ensure you followed [Install the plugin](#install-the-plugin) closely.
-
-## Updating
-
-### Extension
-
-Unfortunately, there is no system for Extensions to auto-update. Either re-download or do `git pull` within the `auto-sd-paint-ext` folder inside of `stable-diffusion-webui\extensions` to update the extension. 
-
-### Plugin
-
-If you used the **symlink install** then no action is required here besides restarting Krita.
-
-Otherwise, repeat [Install the plugin](#install-the-plugin) after pulling the updates.
-
-## Troubleshooting
-
-- Are you running the modified backend? Do note the plugin isn't compatible with the backend of other plugins or the incomplete official API.
-- Delete `krita_diff_plugin.ini` and `krita_diff_plugin_scripts.ini` from `%APPDATA%\krita` (on Windows) or `~/.config/krita` (on Linux) if the plugin is unable to start.
-- If the plugin is able to start but doesn't function as expected, try `Restore Defaults` under the Config tab.
-
 ## Next Steps
 
-You might want to check out the [Usage Guide](https://github.com/Interpause/auto-sd-krita/wiki/Usage-Guide).
+- [Troubleshooting](https://github.com/Interpause/auto-sd-paint-ext/wiki/Troubleshooting)
+- [Update Guide](https://github.com/Interpause/auto-sd-paint-ext/wiki/Update-Guide)
+- [Usage Guide](https://github.com/Interpause/auto-sd-krita/wiki/Usage-Guide)
