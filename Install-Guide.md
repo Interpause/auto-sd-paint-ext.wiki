@@ -14,7 +14,9 @@ Follow the corresponding installation guide from AUTOMATIC1111's wiki:
 
 Download or clone this repository `https://github.com/Interpause/auto-sd-paint-ext` into the `extensions` folder within AUTOMATIC1111's `stable-diffusion-webui` repository. Make sure to add `--api` to `COMMANDLINE_ARGS` in `webui-user.bat` or `webui-user.sh`.
 
-Afterwards, double click `webui-user.bat` as per normal to run it. You should notice a newly added tab, "auto-sd-paint-ext Guide/Panel" added to the webUI.
+Afterwards, double click `webui-user.bat` as per normal to run it. You should notice a newly added tab, "auto-sd-paint-ext Guide/Panel" added to the webUI:
+
+![image](https://user-images.githubusercontent.com/42513874/199502895-7fa3aa7c-3bd7-484f-be7a-a5ad41895068.png)
 
 ## Plugin Installation
 
