@@ -2,7 +2,7 @@
 
 If the `SD Plugin` docked window doesn't appear and isn't present under `Settings > Dockers`, follow steps 1 to 4 from [Enabling the plugin](https://github.com/Interpause/auto-sd-paint-ext/wiki/Install-Guide#enabling-the-plugin). `Stable Diffusion Plugin` will likely be greyed out. [Submit an issue](https://github.com/Interpause/auto-sd-paint-ext/issues) with the error message that is shown when hovering over it.
 
-If `Stable Diffusion Plugin` is not present, ensure you followed [Install the plugin](#install-the-plugin) closely.
+If `Stable Diffusion Plugin` is not present, ensure you followed [Install the plugin](https://github.com/Interpause/auto-sd-paint-ext/wiki/Install-Guide#install-the-plugin) closely.
 
 ### Others
 
