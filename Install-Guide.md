@@ -22,7 +22,7 @@ Remember to also add the `--listen` flag to `COMMANDLINE_ARGS`.
 
 ## Plugin Installation
 
-[Download Krita](https://krita.org/en/download/krita-desktop/) and launch it.
+[Download Krita](https://krita.org/en/download/krita-desktop/) and launch it. Minimally, Krita 5 is needed.
 
 Afterwards follow the steps in the newly added webUI tab, "auto-sd-paint-ext Guide/Panel".
 
