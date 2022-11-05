@@ -16,13 +16,17 @@ Download or clone this repository `https://github.com/Interpause/auto-sd-paint-e
 
 Afterwards, double click `webui-user.bat` as per normal to run it. You should notice a newly added tab, "auto-sd-paint-ext Guide/Panel" added to the webUI:
 
-![image](https://user-images.githubusercontent.com/42513874/199502895-7fa3aa7c-3bd7-484f-be7a-a5ad41895068.png)
+### Remote Use
+
+Remember to also add the `--listen` flag to `COMMANDLINE_ARGS`.
 
 ## Plugin Installation
 
 [Download Krita](https://krita.org/en/download/krita-desktop/) and launch it.
 
 Afterwards follow the steps in the newly added webUI tab, "auto-sd-paint-ext Guide/Panel".
+
+![image](https://user-images.githubusercontent.com/42513874/199502895-7fa3aa7c-3bd7-484f-be7a-a5ad41895068.png)
 
 ## Next Steps
 
