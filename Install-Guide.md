@@ -14,19 +14,24 @@ Follow the corresponding installation guide from AUTOMATIC1111's wiki:
 
 Download or clone this repository `https://github.com/Interpause/auto-sd-paint-ext` into the `extensions` folder within AUTOMATIC1111's `stable-diffusion-webui` repository. Make sure to add `--api` to `COMMANDLINE_ARGS` in `webui-user.bat` or `webui-user.sh`.
 
-Afterwards, double click `webui-user.bat` as per normal to run it. You should notice a newly added tab, "auto-sd-paint-ext Guide/Panel" added to the webUI:
-
-### Remote Use
-
-Remember to also add the `--listen` flag to `COMMANDLINE_ARGS`.
+Afterwards, double click `webui-user.bat` as per normal to run it. You should notice a newly added tab, "auto-sd-paint-ext Guide/Panel" added to the webUI.
 
 ## Plugin Installation
 
 [Download Krita](https://krita.org/en/download/krita-desktop/) and launch it. Minimally, Krita 5 is needed.
 
-Afterwards follow the steps in the newly added webUI tab, "auto-sd-paint-ext Guide/Panel".
+Afterwards follow the steps in the newly added webUI tab, "auto-sd-paint-ext Guide/Panel":
 
 ![image](https://user-images.githubusercontent.com/42513874/199502895-7fa3aa7c-3bd7-484f-be7a-a5ad41895068.png)
+
+## Remote Use
+
+The steps in the webUI tab are still applicable besides one key difference: you cannot symlink from a remote filesystem to your own. The Krita plugin files are located in [`frontends/krita`](https://github.com/Interpause/auto-sd-paint-ext/tree/main/frontends/krita). All that matters is that they are present in `pykrita` folder whether via copying or symlinking from a local clone of the repository. 
+
+### Tips
+
+- Remember to add the `--listen` flag to `COMMANDLINE_ARGS`.
+- For remote use, while the extension will still auto-update, the Krita plugin will not auto-update anymore.
 
 ## Next Steps
 
