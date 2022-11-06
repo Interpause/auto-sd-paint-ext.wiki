@@ -31,6 +31,8 @@ The steps in the webUI tab are still applicable besides one key difference: you 
 ### Tips
 
 - Remember to add the `--listen` flag to `COMMANDLINE_ARGS`.
+- Change "Backend URL" under the Config tab to the ip address of your remote server.
+  - If the remote is Windows try `ipconfig`. On Linux, try `ip a` or `ifconfig`.
 - For remote use, while the extension will still auto-update, the Krita plugin will not auto-update anymore.
 
 ## Next Steps
