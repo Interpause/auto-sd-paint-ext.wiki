@@ -9,6 +9,8 @@ If you can solve any of these, feel free to make a pull request.
 
 Short, under 5 mins videos demonstrating each feature.
 
+Note to self: Easiest/most flexible approach is to record as small snippets, voiceover later. Snippets can be reused for full install/demo video.
+
 - Inpainting
   - Selecting region vs using whole image
   - Sketching + inpainting
