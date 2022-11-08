@@ -8,14 +8,14 @@ For now, watch the (Outdated) Full Usage Demo:
 
 If coming from AUTOMATIC1111's webUI, you may be used to:
 
-- Using white to color the inpainting region
-- Using full resolution inpainting and mask blur
+- Using white to color the inpainting region.
+- Using full resolution inpainting and mask blur.
 
 However, auto-sd-paint-ext's inpainting is more sophisticated:
 
-- The alpha/transparency channel is used for the inpainting region
-- Use selection area to select what region the model sees
-- Use the actual blur in painting for mask blur
+- The alpha/transparency channel is used for the inpainting region (any color can be used).
+- Use the selection area to select what region the model sees.
+- The actual blur in the inpainting layer will be used as the mask blur.
 
 Quick Jump:
 
