@@ -59,9 +59,7 @@ Note to self: Easiest/most flexible approach is to record as small snippets, voi
 - More user feedback.
   - Figure out APIs for live progress feedback.
   - API to feedback token limit.
-- Use alpha channel instead of white channel for masking
-  - The pipeline actually treats the luminance mask as alpha during blending. take advantage of this for finer blending control
-  - investigate using the scribbled corrections itself as the mask instead of needing a separate inpaint layer
+- Investigate using the sketched corrections itself as the mask instead of needing a separate inpaint layer
 
 ## Bugs
 
