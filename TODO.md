@@ -40,7 +40,8 @@ Note to self: Easiest/most flexible approach is to record as small snippets, voi
 
 ## Upstream
 
-- Hypernetwork selection.
+- Hypernetwork & VAE selection.
+  - Hypernetwork strength.
 - Fix new samplers that need configuration.
 - Expose sampler parameters with explanation.
 - Expose more config options in the GUI.
