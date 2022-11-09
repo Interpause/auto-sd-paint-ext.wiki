@@ -21,18 +21,24 @@ However, auto-sd-paint-ext's inpainting is more sophisticated:
 
 Quick Jump:
 
+- [Inpainting Step by Step](#inpainting-step-by-step)
 - [How to perform Full Resolution Inpainting](#how-to-do-full-resolution-inpainting-in-krita)
 - [How to perform Mask Blur](#how-to-do-mask-blur-in-krita)
 
-### How to do Full Resolution Inpainting in Krita
+### Inpainting step by step
 
-In AUTOMATIC1111's webUI, usually the whole image is given to the Stable Diffusion model when inpainting an area. Turning on Full Resolution Inpainting causes the webUI to crop the image to only the region being inpainted plus some padding. This allows the model to inpaint at full resolution, before pasting the generated inpaint back into the original image.
+1. (Optional) Right click inside the Layers panel and click "New Layer from Visible".
 
-In Krita, cropping the image given to the model is _more intuitive_, you just need to select the region you want the model to see.
+![image](https://user-images.githubusercontent.com/42513874/200829501-237cda25-e83d-4dd0-8aa8-bc455a78776f.png)
 
-![image](https://user-images.githubusercontent.com/42513874/200497039-b77fe3d0-defe-4710-8a0a-62c4c256d1ab.png)
+2. (Optional) Make modifications such as sketching, smudging or erasing over parts of the new layer.
+3. Click the plus sign in the Layers panel to create a new layer in which to draw the inpaint mask.
 
-This does the **exact same thing** as Full Resolution Inpainting, but with much more control over what the model sees.
+![image](https://user-images.githubusercontent.com/42513874/200829624-04da4d6d-9152-4ee1-a2b7-642a0e56be0b.png)
+
+4. Draw the inpaint mask. To achieve mask blur, you can use "blurry" brushes such as the airbrush, or apply blur to the layer after you are done drawing (see [How to perform Mask Blur](#how-to-do-mask-blur-in-krita)).
+5. Select the region you want the model to see while inpainting, similar to how full resolution inpainting works (see [How to perform Full Resolution Inpainting](#how-to-do-full-resolution-inpainting-in-krita)).
+6. Ensure the inpaint mask layer is selected and press "Start inpaint".
 
 ### How to do Mask Blur in Krita
 
@@ -45,3 +51,13 @@ In Krita, you can also apply a Gaussian blur to your inpaint mask:
 Or you may use a softer brush that has blur/fade effect (for example, airbrush) when drawing the inpaint mask: 
 
 ![image](https://user-images.githubusercontent.com/42513874/200497744-767311ab-b00e-432d-8da0-9e1a4fd6f4c0.png)
+
+### How to do Full Resolution Inpainting in Krita
+
+In AUTOMATIC1111's webUI, usually the whole image is given to the Stable Diffusion model when inpainting an area. Turning on Full Resolution Inpainting causes the webUI to crop the image to only the region being inpainted plus some padding. This allows the model to inpaint at full resolution, before pasting the generated inpaint back into the original image.
+
+In Krita, cropping the image given to the model is _more intuitive_, you just need to select the region you want the model to see.
+
+![image](https://user-images.githubusercontent.com/42513874/200497039-b77fe3d0-defe-4710-8a0a-62c4c256d1ab.png)
+
+This does the **exact same thing** as Full Resolution Inpainting, but with much more control over what the model sees.
