@@ -8,14 +8,16 @@ For now, watch the (Outdated) Full Usage Demo:
 
 If coming from AUTOMATIC1111's webUI, you may be used to:
 
-- Using white to color the inpainting region.
+- Using white to color the inpainting mask.
 - Using full resolution inpainting and mask blur.
 
 However, auto-sd-paint-ext's inpainting is more sophisticated:
 
-- The alpha/transparency channel is used for the inpainting region (any color can be used).
+- The alpha/transparency channel is used for the inpainting mask (any color can be used).
 - Use the selection area to select what region the model sees.
-- The actual blur in the inpainting layer will be used as the mask blur.
+- The actual blur in the inpainting mask will be used as the mask blur.
+
+**NOTE**: You have to create a paint layer to draw the inpainting mask & ensure the inpaint mask layer is selected.
 
 Quick Jump:
 
@@ -34,12 +36,12 @@ This does the **exact same thing** as Full Resolution Inpainting, but with much 
 
 ### How to do Mask Blur in Krita
 
-In AUTOMATIC1111's webUI, mask blur applies Gaussian blur to your inpaint before inpainting.
+In AUTOMATIC1111's webUI, mask blur applies Gaussian blur to your inpaint mask before inpainting.
 
-In Krita, you can also apply a Gaussian blur to your inpaint layer:
+In Krita, you can also apply a Gaussian blur to your inpaint mask:
 
 ![image](https://user-images.githubusercontent.com/42513874/200498310-022d4f02-19f0-4cba-a0b6-4b09d29d1c50.png)
 
-Or you may use a softer brush that has blur/fade effect (for example, airbrush) when drawing the inpaint layer: 
+Or you may use a softer brush that has blur/fade effect (for example, airbrush) when drawing the inpaint mask: 
 
 ![image](https://user-images.githubusercontent.com/42513874/200497744-767311ab-b00e-432d-8da0-9e1a4fd6f4c0.png)
