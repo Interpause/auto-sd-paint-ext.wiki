@@ -1,9 +1,3 @@
-TODO: write this guide
-
-For now, watch the (Outdated) Full Usage Demo:
-
-[![Youtube Video](http://img.youtube.com/vi/He91J5tSwAQ/0.jpg)](https://youtu.be/He91J5tSwAQ "Full Workflow Guide for auto-sd-krita!")
-
 ## Inpainting
 
 If coming from AUTOMATIC1111's webUI, you may be used to:
@@ -64,3 +58,11 @@ In Krita, cropping the image given to the model is _more intuitive_, you just ne
 ![image](https://user-images.githubusercontent.com/42513874/200497039-b77fe3d0-defe-4710-8a0a-62c4c256d1ab.png)
 
 This does the **exact same thing** as Full Resolution Inpainting, but with much more control over what the model sees.
+
+## Others
+
+TODO: write this guide
+
+For now, watch the (Outdated) Full Usage Demo:
+
+[![Youtube Video](http://img.youtube.com/vi/He91J5tSwAQ/0.jpg)](https://youtu.be/He91J5tSwAQ "Full Workflow Guide for auto-sd-krita!")
