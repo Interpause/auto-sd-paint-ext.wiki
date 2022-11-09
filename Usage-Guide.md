@@ -40,6 +40,9 @@ Quick Jump:
 5. Select the region you want the model to see while inpainting, similar to how full resolution inpainting works (see [How to perform Full Resolution Inpainting](#how-to-do-full-resolution-inpainting-in-krita)).
 6. Ensure the inpaint mask layer is selected and press "Start inpaint".
 
+![image](https://user-images.githubusercontent.com/42513874/200830587-ae18cc05-33eb-49f0-a237-59959ea1568d.png)
+
+
 ### How to do Mask Blur in Krita
 
 In AUTOMATIC1111's webUI, mask blur applies Gaussian blur to your inpaint mask before inpainting.
