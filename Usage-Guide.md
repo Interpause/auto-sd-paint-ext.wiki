@@ -17,7 +17,7 @@ However, auto-sd-paint-ext's inpainting is more sophisticated:
 - Use the selection area to select what region the model sees.
 - The actual blur in the inpainting mask will be used as the mask blur.
 
-**NOTE**: You have to create a paint layer to draw the inpainting mask & ensure the inpaint mask layer is selected.
+**Update**: To make life easier, inpaint mask weight, used for specialized inpainting models, is now directly adjustable from the inpainting tab.
 
 Quick Jump:
 
