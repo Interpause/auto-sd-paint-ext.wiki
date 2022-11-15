@@ -3,7 +3,8 @@ See <https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features> for 
 - Usage as a remote backend supported.
   - Symmetric Encryption supported.
 - GUI doesn't freeze during image generation.
-- Able to use scripts such as SD upscale.
+- Well-designed GUI with individual dockers for each workflow.
+- Able to use scripts such as SD upscale & Outpainting Mk 2.
 - User can select the image portion seen by the model during inpaint/img2img.
 - Alternative highres fix implementation that works better.
 - Images always pass through the upscaler when scaling up no matter which mode is being used unless set to "None".
