@@ -54,7 +54,7 @@ Note to self: Easiest/most flexible approach is to record as small snippets, voi
   - Dedicated outpainting tab
   - Using Sketch + Inpaint as Outpaint technique
   - Use outpainting Mk 2.
-- Save prompts used per Krita document.
+- Save a subset of config options as swappable profiles.
 - Make it more convenient to send images to/from webUI.
 - Show request queue & allow request interruption.
 - More user feedback.
