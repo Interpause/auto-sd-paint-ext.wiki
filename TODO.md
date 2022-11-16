@@ -11,8 +11,10 @@ Short, under 5 mins videos demonstrating each feature.
 
 Note to self: Easiest/most flexible approach is to record as small snippets, voiceover later. Snippets can be reused for full install/demo video.
 
+Another note to self: Youtube's free audio/sound effect library exists. I don't know how you forgot about its existence when making the old demo video.
+
 - Inpainting
-  - Selecting region vs using whole image
+  - Explaining the superior mask blur/full resolution system
   - Sketching + inpainting
   - Rerolling features
   - Removing boundaries (i.e. from img2img, outpainting or txt2img)
@@ -32,6 +34,9 @@ Note to self: Easiest/most flexible approach is to record as small snippets, voi
 - Upscaling
   - SD upscale
   - Conventional upscale
+- Others
+  - UI Docking
+  - Settings Profiles
 
 ## Maintenance
 
