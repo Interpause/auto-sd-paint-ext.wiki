@@ -26,6 +26,7 @@ Quick Jump:
 ![image](https://user-images.githubusercontent.com/42513874/200829501-237cda25-e83d-4dd0-8aa8-bc455a78776f.png)
 
 2. (Optional) Make modifications such as sketching, smudging or erasing over parts of the new layer.
+    - If making modifications, use preserve for the Inpaint Fill.
 3. Click the plus sign in the Layers panel to create a new layer in which to draw the inpaint mask.
 
 ![image](https://user-images.githubusercontent.com/42513874/200831840-ae8b91d2-d143-4cac-b7bb-43b30294ca78.png)
@@ -33,6 +34,7 @@ Quick Jump:
 4. Draw the inpaint mask. To achieve mask blur, you can use "blurry" brushes such as the airbrush, or apply blur to the layer after you are done drawing (see [How to perform Mask Blur](#how-to-do-mask-blur-in-krita)).
 5. Select the region you want the model to see while inpainting, similar to how full resolution inpainting works (see [How to perform Full Resolution Inpainting](#how-to-do-full-resolution-inpainting-in-krita)).
 6. Ensure the inpaint mask layer is selected and press "Start inpaint".
+    - You might want to increase the denoising strength, number of steps or try other samplers.
 
 ![image](https://user-images.githubusercontent.com/42513874/200830587-ae18cc05-33eb-49f0-a237-59959ea1568d.png)
 
