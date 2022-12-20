@@ -45,13 +45,9 @@ Another note to self: Youtube's free audio/sound effect library exists. I don't 
 
 ## Upstream
 
-- Hypernetwork & VAE selection.
-  - Hypernetwork strength.
 - Fix new samplers that need configuration.
 - Expose sampler parameters with explanation.
-- Expose more config options in the GUI.
-  - Seed variation
-  - scripts
+- Expose all config options in the GUI.
 
 ## Features
 
@@ -61,11 +57,7 @@ Another note to self: Youtube's free audio/sound effect library exists. I don't 
   - Use outpainting Mk 2.
 - Save a subset of config options as swappable profiles.
 - Make it more convenient to send images to/from webUI.
-- Show request queue & allow request interruption.
-- More user feedback.
-  - Figure out APIs for live progress feedback.
-  - API to feedback token limit.
-- Investigate using the sketched corrections itself as the mask instead of needing a separate inpaint layer
+- Investigate using the sketched corrections itself as the mask instead of needing a separate inpaint layer.
 
 ## Bugs
 
