@@ -1,3 +1,5 @@
+Keyboard shortcuts can be found at Menubar > Tools > Scripts.
+
 ## Inpainting
 
 If coming from AUTOMATIC1111's webUI, you may be used to:
