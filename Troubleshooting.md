@@ -1,3 +1,7 @@
+### Most Common Cause
+
+After updating A1111 WebUI, the plugin may break due to changes. Use `git checkout` to revert A1111 version. Typically, I will try and fix it as soon as possible. However, changes will typically not be backwards compatible, meaning both A1111 WebUI and the plugin has to be updated after the plugin is fixed.
+
 ### Plugin Docker didn't appear!
 
 If none of the plugin's dockers (i.e., `Inpaint`, `SD Plugin Config`) are present under `Settings > Dockers`, follow steps 1 to 4 from [Enabling the plugin](https://github.com/Interpause/auto-sd-paint-ext/wiki/Install-Guide#enabling-the-plugin). `Stable Diffusion Plugin` will likely be greyed out. [Submit an issue](https://github.com/Interpause/auto-sd-paint-ext/issues) with the error message that is shown when hovering over it.
