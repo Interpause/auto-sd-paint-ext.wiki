@@ -1,4 +1,9 @@
-Keyboard shortcuts can be found at Menubar > Tools > Scripts.
+## Tips
+
+- Keyboard shortcuts can be found at Menubar > Tools > Scripts.
+- SD Upscale (with no upscaler + selected region) is essentially a better img2img.
+- SD Upscale/img2img with low CFG & Denoising strength is useful for removing inpaint boundaries when inpaint blur is insufficient.
+- Use soft eraser on SD Upscale/img2img to selectively keep features & erase img2img "edge".
 
 ## Inpainting
 
