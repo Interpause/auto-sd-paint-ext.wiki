@@ -2,7 +2,7 @@
 
 ### Extension
 
-If `git` was used to install the extension, the extension will attempt to auto-update on startup. Else, repeat [Install the Extension](https://github.com/Interpause/auto-sd-paint-ext/wiki/Install-Guide#install-the-extension).
+Update the extension via the Extensions tab located in the WebUI. Otherwise, set `AUTO_SD_PAINT_EXT_AUTO_UPDATE` to `True` as an environment variable.
 
 ### Plugin
 
