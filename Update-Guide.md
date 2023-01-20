@@ -2,7 +2,13 @@
 
 ### Extension
 
-Update the extension via the Extensions tab located in the WebUI. Otherwise, set `AUTO_SD_PAINT_EXT_AUTO_UPDATE` to `True` as an environment variable.
+Update the extension via the Extensions tab located in the WebUI. 
+
+Alternatively, set `AUTO_SD_PAINT_EXT_AUTO_UPDATE` to `True` as an environment variable in your `webui-user.bat`:
+
+```bat
+set AUTO_SD_PAINT_EXT_AUTO_UPDATE="True"
+```
 
 ### Plugin
 
