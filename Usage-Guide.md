@@ -1,3 +1,7 @@
+## Community Videos
+
+- Thanks [@rexelbartolome](https://github.com/rexelbartolome) for making a rundown of all the plugin's features: <https://www.youtube.com/watch?v=h-BIC9iuPGc>
+
 ## Tips
 
 - Keyboard shortcuts can be found at Menubar > Tools > Scripts.
