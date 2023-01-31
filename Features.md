@@ -1,4 +1,12 @@
+## Community Videos
+
+- Thanks [@rexelbartolome](https://github.com/rexelbartolome) for making a rundown of all the plugin's features: <https://www.youtube.com/watch?v=h-BIC9iuPGc>
+
+## List of Features
+
 See <https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features> for upstream features.
+
+(is outdated):
 
 - Usage as a remote backend supported.
   - Symmetric Encryption supported.
