@@ -1,4 +1,4 @@
-This guide is primarily written for Windows users. However, development is done on a (Gentoo) Linux laptop, so Linux users should have a smooth setup.
+This guide is primarily written for Windows users. However, development is done on a (Gentoo) Linux laptop, so Linux users should have a smooth setup. [@rexelbartolome](https://github.com/rexelbartolome) also made an installation video: <https://youtu.be/eCSIqJ5cmJs>
 
 **NOTE**: Even if you have used a _another/previous Krita plugin_, you must follow [Installing the Extension](#installing-the-extension) below. Our APIs are very unlikely to be compatible.
 
