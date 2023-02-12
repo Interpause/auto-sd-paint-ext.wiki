@@ -12,6 +12,8 @@ If `Stable Diffusion Plugin` is not present, ensure you followed [Install the pl
 
 ### Network Errors
 
+- If using <https://github.com/papuSpartan/stable-diffusion-webui-auto-tls-https>, do note you have to add the SSL cert to the system store as the plugin does not have a way to trust certs.
+  - See: <https://github.com/papuSpartan/stable-diffusion-webui-auto-tls-https#but-im-still-getting-certificate-errors--im-getting-warnings>
 - `Not Found` is equivalent to 404. Ensure `--api` is in `COMMANDLINE_ARGS`. As a sanity check, there should be a section titled "Interpause Backend API" at the bottom of the auto-generated API documentation at http://127.0.0.1:7860/docs.
 - `invalid JSON response` check if you accidentally entered anything into "Optional Encryption Key" under the Config tab. If you intended to do so, check the key is correct.
 - `response timed out`. Be patient.
