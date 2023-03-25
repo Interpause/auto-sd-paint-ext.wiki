@@ -8,6 +8,7 @@
 - SD Upscale (with no upscaler + selected region) is essentially a better img2img.
 - SD Upscale/img2img with low CFG & Denoising strength is useful for removing inpaint boundaries when inpaint blur is insufficient.
 - Use soft eraser on SD Upscale/img2img to selectively keep features & erase img2img "edge".
+- <https://github.com/wojtryb/Shortcut-Composer>: Good Krita keybind creator that can make workflows more smooth, suggested in [#78](https://github.com/Interpause/auto-sd-paint-ext/issues/78).
 
 ## Inpainting
 
